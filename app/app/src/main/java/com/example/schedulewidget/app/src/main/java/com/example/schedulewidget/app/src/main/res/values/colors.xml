@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_bg">#C4101116</color>
+    <color name="glass_stroke">#4D9D7CFF</color>
+    <color name="purple_accent">#A78BFA</color>
+    <color name="purple_pill">#338B5CF6</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#C7C9D4</color>
+    <color name="app_bg">#0D0E12</color>
+</resources>
