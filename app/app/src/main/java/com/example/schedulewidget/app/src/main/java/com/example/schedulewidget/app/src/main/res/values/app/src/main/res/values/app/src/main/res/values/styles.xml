@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScheduleWidget" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/purple_accent</item>
+        <item name="android:windowBackground">@color/app_bg</item>
+    </style>
+</resources>
